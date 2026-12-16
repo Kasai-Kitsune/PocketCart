@@ -18,9 +18,7 @@ PocketCart is an Android app for passing files between two phones over a local W
 
 ## Download
 
-Get the APK from the [Alpha release](https://github.com/Kasai-Kitsune/PocketCart-/releases/tag/Alpha):
-
-[Download PocketCart.apk](https://github.com/Kasai-Kitsune/PocketCart-/releases/download/Alpha/PocketCart.apk)
+Get the APK from the most recent release. 
 
 APK details:
 
@@ -28,10 +26,7 @@ APK details:
 - Version: 1.0 (version code 1)
 - Minimum Android version: Android 8.0 (API 26)
 - Size: about 36 MB
-- SHA-256: `c9460783010b51df752efd8c50bd6ce624b44bb0a440c0ce4bd45ce93fe01cbf`
-
-The current APK is a debug build. Android may ask you to allow installs from an unknown source.
-
+- 
 ## How a transfer works
 
 1. On the sender phone, select one or more files, enter a label, choose a shell, and mint the cartridge. The app prepares and encrypts the payload, then starts the local link.
@@ -43,12 +38,6 @@ The current APK is a debug build. Android may ask you to allow installs from an 
 Keep both devices awake and on the same Wi-Fi network or hotspot until the transfer finishes. The cartridge is single use, and the local link stops after the claim or when hosting is stopped. Only share the QR code with the person who should receive the cartridge.
 
 ## Notes
-
-- Use a hotspot if a Wi-Fi network blocks direct connections between devices.
 - The camera permission is for scanning QR codes. You can paste a link instead.
 - Hosting uses a foreground notification while the local link is active.
 - The link rejects public internet addresses and accepts only local Wi-Fi or hotspot addresses.
-
-## License
-
-Apache License 2.0. See [LICENSE](LICENSE).
